@@ -20,7 +20,7 @@
 ## 🛠️ التقنيات المستخدمة
 - **لغة البرمجة:** Visual Basic .NET (VB.NET)
 - **بيئة التطوير:** Microsoft Visual Studio
-- **قواعد البيانات:** (SQL Server / MS Access) *يعتمد على بيئة تشغيل المشروع*
+- **قواعد البيانات:** Microsoft Access (MS Access)
 - **تصميم الواجهات:** Windows Forms
 - **إصدار التقارير:** Crystal Reports أو RDLC
 
