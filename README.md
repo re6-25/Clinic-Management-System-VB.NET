@@ -38,7 +38,7 @@
    git clone https://github.com/re6-25/Clinic-Management-System-VB.NET.git
    ```
 2. قم بفتح ملف الحل `.sln` باستخدام برنامج **Visual Studio**.
-3. تأكد من إعداد اتصال قاعدة البيانات (Connection String) بشكل صحيح ليتوافق مع جهازك.
+3. تأكد من ربط قاعدة البيانات (المرفقة في مجلد `Database` باسم `عيادة الدكتور المخلافي.accdb`) وضبط (Connection String) ليتوافق مع جهازك.
 4. اضغط على `Start` أو `F5` لتشغيل النظام.
 
 ## 🤝 المساهمة والتطوير
